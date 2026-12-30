@@ -57,7 +57,7 @@
     <img src="https://img.shields.io/badge/Portfolio-16294B?style=flat-square"/>
   </a>
   <a href="https://techlog.bytawan.com/">
-    <img src="https://img.shields.io/badge/Tech%20Blog-E8590C?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Blog-E8590C?style=flat-square"/>
   </a>
   <a href="mailto:kimjuyeon0912@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
